@@ -7,5 +7,6 @@ The principles this code keeps, each pointed at the code that keeps it.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
+| [CHARACTER.md](CHARACTER.md) | The character of PLUGIN.SOUNDCARD_IN |
 | [PRINCIPLES.md](PRINCIPLES.md) | Principles PLUGIN.SOUNDCARD_IN keeps |
 <!-- /wiki:index -->
